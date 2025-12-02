@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Замовлення товару</title>
+</head>
+<body bgcolor="#F5F5DC">
+    <h2 align="center">Завдання 4: Форма замовлення товару</h2>
+
+    <form action="success.html" method="POST">
+        <fieldset style="width: 500px; margin: auto; background-color: #FFFFFF;">
+            <legend align="center"><b>Оформлення замовлення</b></legend>
+            
+            <p>
+                Номер банківського рахунку:<br>
+                <input type="text" name="bank_account" placeholder="UA000000000000000000" size="30">
+            </p>
+            
+            <p>
+                Особистий номер користувача:<br>
+                <input type="number" name="user_id">
+            </p>
+
+            <p>
+                <b>Оберіть товари (можна декілька, затисніть Ctrl):</b><br>
+                <select name="goods" size="5" multiple style="width: 300px;">
+                    <option value="laptop">Ноутбук Gaming Pro</option>
+                    <option value="mouse">Мишка Logitech</option>
+                    <option value="keyboard">Клавіатура Mechanical</option>
+                    <option value="monitor">Монітор 27" 144Hz</option>
+                    <option value="headphones">Навушники Sony</option>
+                </select>
+            </p>
+
+            <p>
+                <b>Коментар до замовлення:</b><br>
+                <textarea name="comments" rows="3" cols="40"></textarea>
+            </p>
+
+            <p>
+                <b>Спосіб оплати:</b><br>
+                <input type="radio" name="payment" value="cash" checked> Готівковий розрахунок<br>
+                <input type="radio" name="payment" value="card"> Безготівковий розрахунок
+            </p>
+
+            <hr>
+            
+            <p>
+                <b>Надіслати додаткову інформацію:</b><br>
+                <input type="checkbox" name="info_balance"> Дані про залишки на рахунку<br>
+                <input type="checkbox" name="info_history"> Список останніх виплат
+            </p>
+
+            <center>
+                <input type="submit" value="Оформити замовлення" style="background-color: lightgreen; font-weight: bold;">
+            </center>
+        </fieldset>
+    </form>
+</body>
+</html>

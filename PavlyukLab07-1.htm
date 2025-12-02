@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота 7 - Завдання 1</title>
+</head>
+<body bgcolor="#F0F8FF">
+    <h2 align="center">Завдання 1: Анкета студента (Павлюк О.В.)</h2>
+    
+    <form action="success.html" method="GET">
+        <pre>
+Ваше ім'я: <input name="name" type="text" maxlength="40" size="40" value="Олександр">
+
+Ваша стать:
+<input type="radio" name="pol" value="male" checked>Чоловіча   <input type="radio" name="pol" value="female">Жіноча
+
+На якому курсі Ви навчаєтесь?
+<select name="curs" size="1">
+    <option value="1">Перший</option>
+    <option value="2">Другий</option>
+    <option value="3" selected>Третій</option>
+    <option value="4">Четвертий</option>
+    <option value="5">П'ятий</option>
+</select>
+
+Які дисципліни ви вивчаєте на курсі?
+<input type="checkbox" name="web" value="yes" checked> WEB-програмування
+<input type="checkbox" name="cpp" value="yes" checked> Програмування на C++
+<input type="checkbox" name="python" value="yes" checked> Python Development
+<input type="checkbox" name="networks" value="yes"> Комп'ютерні мережі
+
+Напишіть декілька слів про себе:
+        </pre>
+        <textarea name="about" rows="6" cols="60" wrap="virtual">Студент групи 303-ТН. Цікавлюся розробкою ігор та веб-дизайном.</textarea>
+        
+        <p>
+            <input type="submit" value="Відіслати дані">
+            <input type="reset" value="Очистити форму">
+            <br><br>
+            Прикріпити фото (можна декілька): 
+            <input type="file" name="friend" size="50" accept="image/*" multiple>
+        </p>
+    </form>
+</body>
+</html>
